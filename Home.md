@@ -1,1 +1,5 @@
-Welcome to the traces wiki!
+# Welcome to the traces wiki!
+
+## Table of Contents
+
+1. [Game Design Document](https://github.com/pk-industries/traces/wiki/Game-Design-Document)
