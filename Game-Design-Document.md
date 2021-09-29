@@ -13,6 +13,8 @@
 ## Core Gameplay
 ## Game Flow
 ## Characters
+
+* Main character
 ## Monsters
 ## Gameplay Elements
 ## Player Controls
