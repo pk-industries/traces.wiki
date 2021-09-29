@@ -1,6 +1,6 @@
 # Game Design Document
 
-## States
+## Standard States
 
 1. Standing (default)
 
@@ -27,4 +27,7 @@
 >> 6. button_b
 >> 7. button_start
 >> 8. crank
-> 
+
+## Unique States
+
+1. Puzzle: Music box
