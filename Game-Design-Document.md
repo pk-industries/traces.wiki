@@ -6,6 +6,8 @@ Traces is a first person experience for the Playdate console. The protagonist is
 
 ## Background
 
+This game was originally inspired by Parker's interest in 1-bit art, and the idea of creating a game on a console with limitations. The crank on the Playdate was also a large inspiration for the game, as Parker originally liked the idea of using the crank for scrolling through horror-themed animations.
+
 ## Description
 
 Traces is a game that takes place in the home of "NAME HERE", who is an unwell individual who experiences a distorted reality. The players job is to unravel the mysteries of "where is his wife", and "what is outside that he is so afraid of?". As the truth is revealed, the demented circumstances of the protagonist's life and mental state are presented to the player.
@@ -19,10 +21,11 @@ Traces is a game that takes place in the home of "NAME HERE", who is an unwell i
 > 1-bit graphics
 
 *Sound
-> Placeholder
+> A preferably headphone-in experience, the player can take in stereo SFX and hand-crafted analog and digital music. 
 
-*Gameplay hardware interaction
-> Crank explanation placeholder
+*Hardware interaction
+> The crank on the side of the Playdate is used in-game for various puzzles, movement, and quirky game play.
+> Other hardware interaction include the use of the internal gyroscope, as well as the built-in condenser microphone. 
 
 ## Genre
 
@@ -39,10 +42,10 @@ The primary platform for Traces is the Playdate, however a port to PC is likely 
 ## Core Gameplay
 
 * Exploration, point-and-click style
-> Description
+> Taking ideas from late 90's/early 00's PC games, the player will traverse the environment using simple controls, viewing mostly static images with the occasional sprinkle of animation. Puzzles will be solved using the crank, d-pad, gyroscope, a/b buttons, and microphone.
 
 * Puzzles
-> Description
+> Puzzles range from standalone experiences that require little to no context of the environment, to seemingly unsolvable convoluted messes.
 
 ## Game Flow
 
