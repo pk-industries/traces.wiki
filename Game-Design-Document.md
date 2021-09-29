@@ -1,33 +1,46 @@
-# Game Design Document
+# Game Concept
 
-## Standard States
+## Introduction
+## Background
+## Description
+## Key Features
+## Genre
+## Platform
+## Concept Art
 
-1. Standing (default)
+# Game Mechanics
 
->* Description:
->* Controls
->> 1. direction_up
->> 2. direction_left
->> 3. direction_right
->> 4. direction_down
->> 5. button_a
->> 6. button_b
->> 7. button_start
->> 8. crank
+## Core Gameplay
+## Game Flow
+## Characters
+## Monsters
+## Gameplay Elements
+## Player Controls
 
-2. Inspect
+# Interface
 
->* Description:
->* Controls
->> 1. direction_up
->> 2. direction_left
->> 3. direction_right
->> 4. direction_down
->> 5. button_a
->> 6. button_b
->> 7. button_start
->> 8. crank
+## Flowcharts
+## Functional Requirements
+## Mockup screens
 
-## Unique States
+# Art and Video
 
-1. Puzzle: Music box
+## Overall goals
+## 2D Art
+## Animation
+## Cinematics
+
+# Sound and Music
+
+## Overall goals
+## Sound effects and music
+
+# Story
+
+## Story overview
+
+# Level Overview
+
+## Location
+## Puzzles
+
