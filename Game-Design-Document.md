@@ -81,11 +81,17 @@ Typical game flow in Traces will be normally linear. Players will be given a por
 ## Player Controls
 
 D-pad up = advance, move forward
+
 D-pad left / right = Turn respective direction
+
 D-pad down = UNDEFINED
+
 A button = Inspect / Confirm
+
 B button = Step away / Put down / Reject
+
 Start = Open menu
+
 Crank = UNDEFINED
 
 # Interface
