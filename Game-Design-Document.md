@@ -14,13 +14,13 @@ Traces is a game that takes place in the home of "NAME HERE", who is an unwell i
 
 ## Key Features
 
-*Compelling story
+* Compelling story
 > Placeholder
 
-*Graphics
+* Graphics
 > 1-bit graphics
 
-*Sound
+* Sound
 > A preferably headphone-in experience, the player can take in stereo SFX and hand-crafted analog and digital music. 
 
 *Hardware interaction
@@ -106,14 +106,39 @@ Crank = UNDEFINED
 # Art and Video
 
 ## Overall goals
+
+The art within Traces aims to utilize 1-bit graphics in an efficient, but unconventional way. The art being able to be pleasantly viewed on the Playdate's 2.7 inch screen, as well as making the art look interesting enough to scale it up for a small-windowed PC version are important aspects of the creation process.
+
 ## 2D Art
+
+The art in this game is created mostly using the pixel-art software Aseprite. Images are created using 4 different colors, and post-processed through 1-bit image processors to make them usable for the Playdate, as well as to give the images a sense of uniformity.
+
 ## Animation
+
+* Programmatic
+> A portion of simple animations are done by programmatically moving images instead of traditionally creating the entirety of every unique image. 
+
+* Frame-by-frame
+> Most animations are created in Aseprite frame-by-frame, and are focused on ensuring that the intended message is conveyed within the limitations of the medium, while stylistically leaning on dirtier, grungier animations that shake and convulse at times.
+
+* Pictures
+> In a stop-motion-esque style, created by moving an object, taking a picture, and repeating this process.
+
 ## Cinematics
 
 # Sound and Music
 
 ## Overall goals
+
+To create an atmosphere with sound effects that make the player nervous, anxious, and jump at times. The music throughout the game has been hand-crafted to fit various situations in the game, utilizing analogue instruments, physical warped tape, programmatic distortion, digital synth, and more.
+
 ## Sound effects and music
+
+* Sound Effects
+SFX play an important role in the game in the case that the player is either wearing headphones with their Playdate to utilize stereo sound, or playing on PC. Directional SFX are a way to convey to the player where a sound is coming from, and how close it may be. 
+
+* Music
+The music in the game is crafted to match certain environments, and juxtaposed into others. Throughout the game, the player may notice music devolving into something unpleasant at times.
 
 # Story
 
