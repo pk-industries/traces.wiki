@@ -16,12 +16,12 @@ This all changed when she discovered she was pregnant. In one of her last letter
 
 # Game Narrative
 
-### START MENU
+### Start Menu
 
 
 Though a window: a light hums over a small garage. We’re in rural Texas. Above the garage a light window blows a Texas flag. The player is prompted to *WAKE UP.*
 
-### WAKE UP
+### Wake up
 
 
 We’re inside a bedroom. In the bed, a 25 year old man sleeps. A depressed pillow next to him. He throws his arm out and finds the spot empty and wakes up. Checks the clock: 2:13am.
@@ -145,7 +145,7 @@ Our main character walks out from his house, in the distance, the sun peeks over
 
 ### Alterate Ending
 
-### END CREDITS
+### End Credits
 
 ----
 
