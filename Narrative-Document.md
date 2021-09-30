@@ -17,7 +17,7 @@ The daughter of a wealthy oil businessman, Elizabeth never had to worry about mo
 
 This all changed when she discovered she was pregnant. In one of her last letters to her mother, she exclaimed excitement and was planning on telling Oscar that night.
 
-# GAME NARRATIVE
+# Game Narrative
 
 ### START MENU
 
