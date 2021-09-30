@@ -6,11 +6,13 @@
 
 
 **Oscar Marat**
+
 Born in Northern Texas, Oscar never left his home region. The furthest he lived away is when he went to TCU, but even then he got back near his home town of Odessa as quickly as possible. But Oscar didn't come home empty handed. He brought his bride to be, Elizabeth, with him. Like all men coming of age in the 1960s, Oscar studied business, and quickly found himself a job managing a department store in Odessa. This is where any ambition Oscar had for life died. He found himself returning home from work, and spending hours with a bottle of beer in front of the TV. His zest for life faded. He became a man that lacked any purpose in life. One that really just went through the motion. Oxygen in, CO2 out. That's all there is. 
 
 All of that changed with Elizabeth told him she was pregnant.
 
 **Elizabeth Marat**
+
 The daughter of a wealthy oil businessman, Elizabeth never had to worry about money growing up in the affluent part Houston. In an affluent family, any whim or desire was her's. But, like so many before her, a sheltered life left her searching for something more. She attended TCU university and ended up meeting a rugged man named Oscar. She quickly fell for him and was drawn to his enjoyment of the little things. Subconsciously, this was a way to stick it to her parents. After school, they moved back to Oscar's home town of Odessa. Elizabeth quickly settled into being a homemaker. But, as Oscar increasingly became agitated with life, she began writing, sometimes disturbing letters to her mother back in Houston. She seemed not only concerned about her husbands mental health, but also her own safety. 
 
 This all changed when she discovered she was pregnant. In one of her last letters to her mother, she exclaimed excitement and was planning on telling Oscar that night.
