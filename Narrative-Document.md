@@ -155,7 +155,7 @@ Our main character walks out from his house, in the distance, the sun peeks over
 
 ----
 
-### Gameplay Ideas
+# Gameplay Ideas
 
 - Rotary Phone
 - Old music box
@@ -163,7 +163,7 @@ Our main character walks out from his house, in the distance, the sun peeks over
 - Use kitchen knife to shimmy door open
 - Using a record and record player, user must rotate crank at the right speed to get something to happen. Maybe listening to a lyric
 
-### Other Mechanics
+# Other Mechanics
 
 - Opening window and seeing obscured older version of himself
 - Peeling back shower curtain
@@ -171,7 +171,7 @@ Our main character walks out from his house, in the distance, the sun peeks over
 - Padlock on front door
 - Gun safe hidden under rug
 
-### Other Story Ideas
+# Other Story Ideas
 
 - The MC is dealing with some past trauma - perhaps someone broke into the house years ago and they lost their child from a random act of violence. 
 - Lots of the gameplay elements and puzzles are actually from the wife, as if she was preparing to leave him one day, but he figured it out. 
