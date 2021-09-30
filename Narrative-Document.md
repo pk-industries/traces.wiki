@@ -160,6 +160,3 @@ Our main character walks out from his house, in the distance, the sun peeks over
 - Lots of the gameplay elements and puzzles are actually from the wife, as if she was preparing to leave him one day, but he figured it out. 
 
 ### Temp Layout
-
-
-![image](https://media.discordapp.net/attachments/874485997696598096/874637892117495818/house.PNG?width=400&height=280)
