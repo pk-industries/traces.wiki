@@ -110,7 +110,7 @@ On the ceiling of the kitchen is a pulldown attic door. However, the draw string
 
 Cramped, A-Frame. The kind of attic we’ve seen in tons of horror films before. There are a few things the player can interact with here. 
 
-### Gameplay
+**Gameplay**
 
 > PUZZLE SIX - Releasing the Bathroom Door 
 
