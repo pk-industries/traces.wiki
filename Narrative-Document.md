@@ -2,7 +2,7 @@
 
 *Last Updated: 09/30/21*
 
-### Characters
+# Characters & Backstory
 
 
 **Oscar Marat**
@@ -16,6 +16,8 @@ All of that changed with Elizabeth told him she was pregnant.
 The daughter of a wealthy oil businessman, Elizabeth never had to worry about money growing up in the affluent part Houston. In an affluent family, any whim or desire was her's. But, like so many before her, a sheltered life left her searching for something more. She attended TCU university and ended up meeting a rugged man named Oscar. She quickly fell for him and was drawn to his enjoyment of the little things. Subconsciously, this was a way to stick it to her parents. After school, they moved back to Oscar's home town of Odessa. Elizabeth quickly settled into being a homemaker. But, as Oscar increasingly became agitated with life, she began writing, sometimes disturbing letters to her mother back in Houston. She seemed not only concerned about her husbands mental health, but also her own safety. 
 
 This all changed when she discovered she was pregnant. In one of her last letters to her mother, she exclaimed excitement and was planning on telling Oscar that night.
+
+# GAME NARRATIVE
 
 ### START MENU
 
