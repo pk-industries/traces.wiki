@@ -1,5 +1,3 @@
-# Narrative Document
-
 *Last Updated: 09/30/21*
 
 # Characters & Backstory
