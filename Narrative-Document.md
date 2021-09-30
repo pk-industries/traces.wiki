@@ -34,7 +34,7 @@ The sound of a shower running.
 
 The man sits up out of bed and stands. 
 
-### BEDROOM
+### Bedroom
 
 
 **Layout**
@@ -61,8 +61,7 @@ The player has the option to move around the bedroom. Naturally, they will appro
 
 As the player opens the door from the bedroom, they enter the— 
 
-### HALLWAY
-
+### Hallway
 
 **Layout**
 
@@ -86,8 +85,7 @@ The answer to the rotary phone puzzle is to dial in the phone number for Odessa 
 
 Behind a painting, a fuse box must be opened and then the breaker must be reset.
 
-### KITCHEN
-
+### Kitchen
 
 **Layout**
 
@@ -103,8 +101,7 @@ The room is dark. Only the light from above the garage seeps in. As the player e
 
 On the ceiling of the kitchen is a pulldown attic door. However, the draw string is cut off and it is not accessible. In order to climb into the attic, the player must retrieve the ladder from the hallway closet.
 
-### ATTIC
-
+### Attic
 
 **Layout**
 
@@ -119,8 +116,7 @@ Cramped, A-Frame. The kind of attic we’ve seen in tons of horror films before.
 > 	She made me put in this safety string. Incase for some reason something happened to one of us. God knows she was paranoid.
 
 
-### BATHROOM
-
+### Bathroom
 
 **Layout**
 
@@ -136,17 +132,18 @@ CUT TO:
 
 Close on the shower head. We’re pulling in references from Psycho here. As the player uses the CRANK, the camera tilts down to finally show our big reveal - the dead wife. 30 years gone. Her body mostly decomposed, it’s nasty. 
 
-### LEAVING THE HOUSE
+### Leaving the house
 
 
 At the end of the game, the player opens the front door to the house. For the first time, we see the player from the outside of the house, and see them as they truly are, a 65 year old man, who has been locked inside of his house for the past 30 years. 
 
 As our main character leaves the house, we realize the horror of what has happened. This is a monster who has been trapped in his house, a man with deep mental illness, and a world that he is going to be unleashed upon.
 
-### ENDING CINEMATIC
-
+### Ending Cinematic
 
 Our main character walks out from his house, in the distance, the sun peeks over the horizon.  As he fades into the distance, the camera pans back to the open bathroom door. The shower still runs.
+
+### Alterate Ending
 
 ### END CREDITS
 
