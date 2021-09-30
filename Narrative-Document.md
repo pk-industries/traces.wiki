@@ -1,5 +1,11 @@
 *Last Updated: 09/30/21*
 
+# Setting
+
+Traces is set in a nondescript time in rural Texas. Since our (spoilers) main character, Oscar, is struggling with dementia, the player will equally be confused as to what time it is. Oscar believes it is still the 1970s. Trucks are loud, gas is cheap. Unbeknownst to Oscar, his mind is stuck in the night he killed his wife -- and 50 years have passed since then. Environmental clues will provide a disconnect to what Oscar says as he explores the house.
+
+The entire game is set inside a house in rural Texas. It's an aging single story. Something that has needed TLC for quite some time. Wooden floorboards creak when they are walked on. Paint is cracking. Hell, there are likely some critters living in the walls. All of that said, it is still a home, and should have the touches of love that one would come to expect. Pictures are framed. Corners are decorated with plants or furniture, etc.
+
 # Characters & Backstory
 
 ### Oscar Marat
