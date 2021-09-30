@@ -2,9 +2,6 @@
 
 *Last Updated: 08/21/21*
 
-# Narrative
-
-
 ### START MENU
 
 
