@@ -23,7 +23,7 @@ Traces is a game that takes place in the home of "NAME HERE", who is an unwell i
 * Sound
 > A preferably headphone-in experience, the player can take in stereo SFX and hand-crafted analog and digital music. 
 
-*Hardware interaction
+* Hardware interaction
 > The crank on the side of the Playdate is used in-game for various puzzles, movement, and quirky game play.
 > Other hardware interaction include the use of the internal gyroscope, as well as the built-in condenser microphone. 
 
@@ -53,14 +53,14 @@ Typical game flow in Traces will be normally linear. Players will be given a por
 
 ## Characters
 
-* Main character
-> Placeholder
+* Oscar Marat
+> Born in Northern Texas, Oscar never left his home region. Managed a department store in Odessa. This is where any ambition Oscar had for life died. He found himself returning home from work, and spending hours with a bottle of beer in front of the TV.
 
-* Main character's wife
-> Placeholder
+* Elizabeth Marat
+> The daughter of a wealthy oil businessman, Elizabeth never had to worry about money growing up in the affluent part Houston. In an affluent family, any whim or desire was her's. But, like so many before her, a sheltered life left her searching for something more. She attended TCU university and ended up meeting a rugged man named Oscar.
 
 * Main character's late son
-> Placeholder
+> Placeholder Text
 
 ## Monsters
 
