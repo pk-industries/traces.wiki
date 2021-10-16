@@ -87,14 +87,13 @@ One of the options the player has to find their way around is to use the crank f
 
 **PUZZLE THREE - THE FUSE BOX**
 
-Along the wall is a fuse box. The player should open it up and six fuses and a label next to them. The fuses are for the various rooms in the house. 
+Along the wall is a fuse box. The player should open it up and five fuses and a label next to them. The fuses are for the various rooms in the house. 
 
 - Bedroom
 - Hallway
 - Kitchen
 - Attic
 - Bathroom
-
 
 **PUZZLE TWO - THE CALENDAR**
 
