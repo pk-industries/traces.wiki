@@ -6,6 +6,12 @@ Traces is set in a nondescript time in rural Texas. Since our (spoilers) main ch
 
 The entire game is set inside a house in rural Texas. It's an aging single story. Something that has needed TLC for quite some time. Wooden floorboards creak when they are walked on. Paint is cracking. Hell, there are likely some critters living in the walls. All of that said, it is still a home, and should have the touches of love that one would come to expect. Pictures are framed. Corners are decorated with plants or furniture, etc.
 
+# Mechanics
+
+## Flashlight
+
+One of the options the player has to find their way around is to use the crank flashlight in their hand. The player can hold up the flashlight and use the playdate crank to light their way. The flashlight slowly dies overtime so the player must periodically crank it to keep it on when the lights are out in the house.
+
 # Characters & Backstory
 
 ## Oscar Marat
@@ -34,7 +40,6 @@ We’re inside a bedroom. In the bed, a 25 year old man sleeps. A depressed pill
 
 > "Elizabeth must be having trouble sleeping again. I told her it's those damn horror novels she keeps reading. It gives her nightmares."
 
-
 The sound of a shower running.
 
 > "She must showering. It always helps her sleep."
@@ -56,13 +61,11 @@ The player has the option to move around the bedroom. Naturally, they will appro
 
 **PUZZLE ONE - GETTING OUT OF THE BEDROOM**
 
-
 The first puzzle of the game is to get out of the bedroom and into the hallway. The player will approach the bedroom door and find that that it’s padlocked. When the player grabs the padlock for the first time...
 
 > "Ah damn, where did I put that code." 
 
-
-The solution to this puzzle is on their wedding photo. On one of the walls there is a photo of a happy couple. Along some musical notes to “here comes the bride.”  When the player plays this tune on the musical box, it opens up and reveals the code the padlock.
+The solution to this puzzle is on their wedding photo. On one of the walls there is a photo of a happy couple. Along some musical notes to “here comes the bride.”  When the player plays this tune on the musical box, it opens up and reveals the code the padlock. Next to the music box is the flashlight the the player will grab.
 
 The padlock is used by turning the crank like you would with a typical padlock. As the player opens the door from the bedroom, they enter the— 
 
@@ -76,7 +79,22 @@ There is also a FUSE BOX. The player will need to use this later in order to get
 
 ### Gameplay
 
-As the player exits the room and turns the corner, they will see a GHOSTLY IMAGE of a child. It will appear as a jump scare. As the player walks toward the ghost, they will round the corner and the child will be gone.
+As the player exits the room and turns the corner, they will see a GHOSTLY IMAGE of a child. It will appear as a jump scare. As the player walks toward the ghost, they will round the corner and the child will be gone. As the player steps forward, the lights flash off. The player needs to find the fuse box to continue.
+
+> "This damn house. One of these days I'll get an electrician out here. I hate finding the fuse box in the dark."
+
+One of the options the player has to find their way around is to use the crank flashlight in their hand. 
+
+**PUZZLE THREE - THE FUSE BOX**
+
+Along the wall is a fuse box. The player should open it up and six fuses and a label next to them. The fuses are for the various rooms in the house. 
+
+- Bedroom
+- Hallway
+- Kitchen
+- Attic
+- Bathroom
+
 
 **PUZZLE TWO - THE CALENDAR**
 
@@ -152,6 +170,14 @@ Our main character walks out from his house, in the distance, the sun peeks over
 # Alternate Ending
 
 # Easter Eggs
+
+## The Hidden Note
+
+Hidden in the floorboards of the attic is a note from the wife that re-contextualizes the entire narrative. To access the note, the player must have the fuse box in the correct order. All the fuses must be off except for the kitchen light. The player must then go to the attic and will see light leaking through a loose floorboard. When the player selects the floorboard the find the note -- 
+
+> Oscar, Part of me wants you to find this, but, most of me doesn't. I don't know if you'll ever read this, but I think its important you know why. You're sick, Oscar. And I can't help you. I don't know how to help you. The episodes, the paranoia. The man that I married is gone.  And as painful as it is to see you like this. It's even more painful to imagine our baby going through the same pain you did. I can't do it. I can't bring myself to bring another life into this family. And I can't do it anymore. I'm sorry.
+
+
 
 # End Credits
 
