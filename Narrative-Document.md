@@ -85,7 +85,7 @@ As the player exits the room and turns the corner, they will see a GHOSTLY IMAGE
 
 One of the options the player has to find their way around is to use the crank flashlight in their hand. 
 
-**PUZZLE THREE - THE FUSE BOX**
+**PUZZLE TWO - THE FUSE BOX**
 
 Along the wall is a fuse box. The player should open it up and five fuses and a label next to them. The fuses are for the various rooms in the house. 
 
@@ -95,18 +95,15 @@ Along the wall is a fuse box. The player should open it up and five fuses and a 
 - Attic
 - Bathroom
 
-**PUZZLE TWO - THE CALENDAR**
+The player can reset the fuses in the house, but no matter how many times they try to reset the bathroom fuse, it always flips immediately.
 
-Hanging on one of the walls is a calendar from 1974. The calendar is labelled to August.  The player can flip through the various months of the calendars. Certain dates are circled and highlighted. These tell the story of our protagonist. The most important date is November 19th. It is circled, and has a “Odessa Family Counseling” written next to it, along with the phone number of the clinic.
+**PUZZLE THREE - THE CALENDAR**
 
-**PUZZLE THREE - ROTARY PHONE**
+Hanging on one of the walls is a calendar from 1974. The player can flip through the various months of the calendars. Certain dates are circled and highlighted. These tell the story of our protagonist. The most important date is November 19th. It is circled, and has a “Odessa Family Counseling” written next to it, along with the phone number of the clinic.
 
+**PUZZLE FOUR - ROTARY PHONE**
 
 The answer to the rotary phone puzzle is to dial in the phone number for Odessa Family Counseling. If the player enters this phone number into the rotary phone, it will open up. Inside is a small key that’s used to open the closet door.
-
-**PUZZLE FOUR - FUSE BOX**
-
-Behind a painting, a fuse box must be opened and then the breaker must be reset.
 
 ## Kitchen
 
@@ -114,14 +111,13 @@ Behind a painting, a fuse box must be opened and then the breaker must be reset.
 
 ### Gameplay
 
-**PUZZLE FOUR - TURNING THE LIGHTS ON**
-
+**PUZZLE FIVE - TURNING THE LIGHTS ON**
 
 The room is dark. Only the light from above the garage seeps in. As the player enters-
 
 > Ah shit. I'm never in this room past dark. I still haven't finished rewiring the light switch.
 
-**PUZZLE FIVE - REACHING THE ATTIC**
+**PUZZLE SIX - REACHING THE ATTIC**
 
 On the ceiling of the kitchen is a pulldown attic door. However, the draw string is cut off and it is not accessible. In order to climb into the attic, the player must retrieve the ladder from the hallway closet.
 
@@ -133,11 +129,11 @@ Cramped, A-Frame. The kind of attic we’ve seen in tons of horror films before.
 
 ### Gameplay
 
-**PUZZLE SIX - Releasing the Bathroom Door **
+**PUZZLE SEVEN - Releasing the Bathroom Door **
 
 The player finds a string that runs through a crack in the floorboards. If the player picks it and pulls on it with the crank, they will here a CLICK from downstairs.
 
-> 	"She made me put in this safety string. Incase for some reason something happened to one of us. God knows she was paranoid."
+> "She made me put in this safety string. Incase for some reason something happened to one of us. God knows she was paranoid."
 
 
 ## Bathroom
@@ -167,6 +163,8 @@ As our main character leaves the house, we realize the horror of what has happen
 Our main character walks out from his house, in the distance, the sun peeks over the horizon.  As he fades into the distance, the camera pans back to the open bathroom door. The shower still runs.
 
 # Alternate Ending
+
+If the player finds the Hidden Note (something cool happens)
 
 # Easter Eggs
 
