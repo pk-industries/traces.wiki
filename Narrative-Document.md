@@ -67,7 +67,7 @@ The first puzzle of the game is to get out of the bedroom and into the hallway. 
 
 A little bit later.
 
-> “You should’ve seen the house before we switched to padlocks. I sounded like a janitor walking around my own home. We made a compromise and settled on codes we can both remember. I guess it’s codes only she remembers.” 
+> “You should’ve seen the house before we switched to padlocks. I sounded like a janitor walking around my own home. We made a compromise and settled on codes we can both remember. Turns out it’s codes only she remembers.” 
 
 The solution to this puzzle is on their wedding photo. On one of the walls there is a photo of a happy couple. Along some musical notes to “here comes the bride.”  When the player plays this tune on the musical box, it opens up and reveals the code the padlock. Next to the music box is the flashlight the the player will grab.
 
