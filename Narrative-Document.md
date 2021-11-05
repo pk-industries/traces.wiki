@@ -38,11 +38,11 @@ Though a window: a light hums over a small garage. We’re in rural Texas. Above
 
 We’re inside a bedroom. In the bed, a 25 year old man sleeps. A depressed pillow next to him. He throws his arm out and finds the spot empty and wakes up. Checks the clock: 2:13am.
 
-> "Elizabeth must be having trouble sleeping again. I told her it's those damn horror novels she keeps reading. It gives her nightmares."
+> "Elizabeth must be having trouble sleeping again. It’s been this way for a few months. The doctors said insomnia is common after trauma."
 
 The sound of a shower running.
 
-> "She must showering. It always helps her sleep."
+> "She must showering. It always helps her sleep. I should check on her."
 
 The man climbs from his bed and stands.
 
