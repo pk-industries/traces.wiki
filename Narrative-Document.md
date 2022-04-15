@@ -71,7 +71,25 @@ A little bit later.
 
 The solution to this puzzle is on their wedding photo. On one of the walls there is a photo of a happy couple. Along some musical notes to “here comes the bride.”  When the player plays this tune on the musical box, it opens up and reveals the code the padlock. Next to the music box is the flashlight the the player will grab.
 
-The padlock is used by turning the crank like you would with a typical padlock. As the player opens the door from the bedroom, they enter the — 
+The padlock is used by turning the crank like you would with a typical padlock. As the player opens the door from the bedroom, they enter the hallway.
+
+*later, coming back to bedroom*
+
+## Bedroom Closet
+
+### Layout
+
+Walk-in closet, empty save for some boxes and a few of Oscar's clothes. There doesn't seem to be a light anywhere.
+
+### Gameplay
+
+The player can walk in, and find themself looking at south wall of the closet, Elizabeth's side of the closet. Hangars hang empty here; a couple boxes with unseen contents. On the west side of the closet is Oscar's side, where only a few shirts hang and a couple pairs of pants.
+
+> "Man, Elizabeth really needs to do laundry! She's totally out of clothes. She does this pretty often. I don't blame her; she hates doing laundry."
+
+*facing Oscar's side of the closet*
+
+> "It's not like I have that many clothes anyways, I wear the same thing most days."
 
 ## Hallway
 
@@ -109,11 +127,25 @@ Hanging on one of the walls is a calendar from 1974. The player can flip through
 
 The answer to the rotary phone puzzle is to dial in the phone number for Odessa Family Counseling. If the player enters this phone number into the rotary phone, it will open up. Inside is a small key that’s used to open the closet door.
 
-## Kitchen
+## Living Room
 
-## Layout
+### Layout
+
+Largest open area of the house. A dead plant in the corner, an old TV that barely works, a calendar, a couch, a record player, a closet, and the front door. Tile floor, cracked a bit.
 
 ### Gameplay
+
+The player can go a few different directions from here, going towards the TV will enable them to turn the knobs and see different channels. They find something in the plant in the corner of the room. There's a puzzle at the record player in order to pick the correct record for something to happen. The coat closet can be viewed. The calendar can be viewed. The couch can be sat on. The windows on the south side on either sides of the front door cannot be seen out of for some reason. The front door is locked, and MC wants to leave.
+
+## Kitchen
+
+### Layout
+
+Player walks in from the south side of the kitchen, a window above the sink on the east wall. Dimly lit outside, the garage can be seen from a distance. Typical kitchen, albeit a bit primitive. cupboards on the east side, laundry room on the far north. A string hanging from the ceiling to the attic. 
+
+### Gameplay
+
+Player can open some cupboards, look at the table, look outside the window above the kitchen sink, and open the laundry room door. 
 
 **PUZZLE FIVE - TURNING THE LIGHTS ON**
 
