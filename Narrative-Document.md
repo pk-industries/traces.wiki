@@ -237,4 +237,6 @@ Hidden in the floorboards of the attic is a note from the wife that re-contextua
 - Oscar is dealing with some past trauma - perhaps someone broke into the house years ago and they lost their child from a random act of violence. 
 - Lots of the gameplay elements and puzzles are actually from the wife, as if she was preparing to leave him one day, but he figured it out. 
 
+# New Gameplay / Dialogue Ideas (April '22)
+
 ### Temp Layout
